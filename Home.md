@@ -7,7 +7,3 @@
 - [Evidencia proyecto base](evidencia-proyecto-base)
 - [Servicios](servicios)
 - [Resultados finales](resultados-finales)
-
-## Ingeniería de software
-- [Estado del proyecto](estado-del-proyecto)
-
