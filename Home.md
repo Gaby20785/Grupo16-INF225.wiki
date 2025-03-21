@@ -7,4 +7,4 @@
 - [Evidencia proyecto base](evidencia-proyecto-base)
 - [Servicios](servicios)
 - [Resultados finales](resultados-finales)
-- [Informe de Retrospectiva del Proyecto]
+- [Informe de Retrospectiva del Proyecto](https://github.com/Gaby20785/Grupo16-INF225/wiki/Informe-de-Retrospectiva-del-Proyecto)
