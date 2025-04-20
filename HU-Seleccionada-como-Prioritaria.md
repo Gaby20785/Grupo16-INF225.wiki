@@ -1,4 +1,4 @@
-## HU2 – Asignación de roles y permisos
+## HU10 – Asignación de roles y permisos
 
 ### Justificación de prioridad:
 
