@@ -11,3 +11,4 @@
 ## Ingeniería de Software
 - [Informe de Retrospectiva del Proyecto](https://github.com/Gaby20785/Grupo16-INF225/wiki/Informe-de-Retrospectiva-del-Proyecto)
 - [Objetivos y criterios de éxito (actualizado)](https://github.com/Gaby20785/Grupo16-INF225/wiki/Objetivos-y-criterios-de-%C3%A9xito-(actualizado))
+- [Actores relevantes y diagrama de contexto (actualizado)](https://github.com/Gaby20785/Grupo16-INF225/wiki/Actores-relevantes-y-diagrama-de-contexto-(actualizado))
