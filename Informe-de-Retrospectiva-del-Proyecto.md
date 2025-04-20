@@ -27,7 +27,7 @@ Sin embargo, las siguientes fases, como el desarrollo, pruebas y validación con
 
 ![image](https://github.com/user-attachments/assets/aaba1161-7604-430d-acc3-6e6f2fb57497)
 #### Justificación:
-- Se ha reclutado a los integrantes que conformarán el equipo de trabajo para el proyecto pero aún no se define los roles que van a cumplir ya que existen problemas en la claridad de responsabilidades y funciones en el equipo de trabajo.
+- Se ha reclutado a los integrantes que conformarán el equipo de trabajo para el proyecto pero aún no se definen los roles que van a cumplir ya que existen problemas en la claridad de responsabilidades y funciones en el equipo de trabajo.
 
 ![image](https://github.com/user-attachments/assets/8043ae3f-cb7d-4db5-bb10-d0ad5a0b1a9e)
 #### Justificación:
@@ -66,49 +66,49 @@ En conclusión si way of working ni team están en un estado óptimo todos los o
 
 Existe el riesgo de que el software desarrollado no cumpla con los estándares de calidad esperados, afectando la satisfacción del usuario final y la adopción del producto.
 
-Impacto: Alto
-Probabilidad de Ocurrencia: Alta
-Exposición: Muy Alto
-Estado del Riesgo: Activo y mitigado
-Medidas de Mitigación: Verificación constante de requisitos y funcionamiento del software
+* Impacto: Alto
+* Probabilidad de Ocurrencia: Alta
+* Exposición: Muy Alto
+* Estado del Riesgo: Activo y mitigado
+* Medidas de Mitigación: Verificación constante de requisitos y funcionamiento del software
 
 #### 2. Retraso en la Integración del Sistema
 
 La integración de diferentes componentes del sistema podría demorarse, impactando negativamente el cronograma de despliegue en producción.
 
-Impacto: Alto
-Probabilidad de Ocurrencia: Media
-Exposición: Alto
-Estado del Riesgo: Activo y no mitigado
-Medidas de Mitigación: Mejor gestión de tiempos y delegación de responsabilidades
+* Impacto: Alto
+* Probabilidad de Ocurrencia: Media
+* Exposición: Alto
+* Estado del Riesgo: Activo y no mitigado
+* Medidas de Mitigación: Mejor gestión de tiempos y delegación de responsabilidades
 
 #### 3. Comunicación Ineficiente entre los Miembros del Equipo
 
 Falta de comunicación efectiva entre los miembros del equipo, lo que puede generar malentendidos, retrasos y problemas de coordinación.
 
-Impacto: Medio
-Probabilidad de Ocurrencia: Alta
-Exposición: Alto
-Estado del Riesgo: Activo y no mitigado
-Medidas de Mitigación: Fomentar mayor nivel de compromiso con los miembros del equipo, y mantener canales de comunicación abiertos
+* Impacto: Medio
+* Probabilidad de Ocurrencia: Alta
+* Exposición: Alto
+* Estado del Riesgo: Activo y no mitigado
+* Medidas de Mitigación: Fomentar mayor nivel de compromiso con los miembros del equipo, y mantener canales de comunicación abiertos
 
 #### 4. Falta de Involucramiento de las Partes Interesadas
 
 El bajo compromiso o participación de las partes interesadas puede llevar a una falta de alineación con los requisitos del cliente y expectativas no cumplidas.
 
-Impacto: Medio
-Probabilidad de Ocurrencia: Media
-Exposición: Medio
-Estado del Riesgo: Activo y mitigado
-Medidas de Mitigación: Participar en reuniones con el cliente y atención de dudas
+* Impacto: Medio
+* Probabilidad de Ocurrencia: Media
+* Exposición: Medio
+* Estado del Riesgo: Activo y mitigado
+* Medidas de Mitigación: Participar en reuniones con el cliente y atención de dudas
 
 #### 5. Problemas de Compatibilidad Técnica
 
 Dificultades para integrar el sistema con plataformas o tecnologías existentes, lo que podría requerir ajustes adicionales y tiempo extra.
 
-Impacto: Alto
-Probabilidad de Ocurrencia: Baja
-Exposición: Medio
-Estado del Riesgo: No activo
-Medidas de Mitigación: Estar atento al feedback para saber en qué plataforma el sistema falla y centrar allí el desarrollo. Programar de tal manera que el software pueda funcionar en cualquier lugar
-Este orden de prioridad permite enfocar los recursos y las acciones de mitigación en los riesgos que representan una mayor amenaza para el proyecto.
+* Impacto: Alto
+* Probabilidad de Ocurrencia: Baja
+* Exposición: Medio
+* Estado del Riesgo: No activo
+* Medidas de Mitigación: Estar atento al feedback para saber en qué plataforma el sistema falla y centrar allí el desarrollo. Programar de tal manera que el software pueda funcionar en cualquier lugar
+* Este orden de prioridad permite enfocar los recursos y las acciones de mitigación en los riesgos que representan una mayor amenaza para el proyecto.
