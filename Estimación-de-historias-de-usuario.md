@@ -30,7 +30,7 @@
 - **Estimación:** 8
 - **Justificación:** Al implementar un sistema de versiones implica guardar estados anteriores, mantener un historial y permitir restauración. Requiere una estructura de datos adecuada y controles de interfaz. Es una funcionalidad clave con integración interna.
 
-
-
-
+### HU014: Editor para la creación de boletines.
+- **Estimación** 5
+- **Justificación:** Es una funcionalidad de complejidad media, ya que requiere integrar un editor visual que permita dar formato al contenido, insertar imágenes y organizar elementos de forma intuitiva.
 
