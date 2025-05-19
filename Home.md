@@ -15,3 +15,4 @@
 - [Proceso descrito por el cliente](https://github.com/Gaby20785/Grupo16-INF225/wiki/Proceso-descrito-por-el-cliente)
 - [Estimación de historias de usuario](https://github.com/Gaby20785/Grupo16-INF225/wiki/Estimaci%C3%B3n-de-historias-de-usuario)
 - [HU Seleccionada como Prioritaria](https://github.com/Gaby20785/Grupo16-INF225/wiki/HU-Seleccionada-como-Prioritaria)
+- [Casos de prueba](https://github.com/Gaby20785/Grupo16-INF225/wiki/Casos-de-Prueba)
