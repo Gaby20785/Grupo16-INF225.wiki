@@ -8,6 +8,8 @@ Estos endpoints están relacionados con las historias de usuario H0003: Usuarios
 
 ![image](https://github.com/user-attachments/assets/30de7689-e882-4a8e-85de-5ce3a229b41a)
 
+_Nota: No se incluyeron casos frontera (por ejemplo: contraseñas extremadamente largas o campos vacíos). Esto se debe a que se decidió controlar los límites de entrada mediante validaciones en el formulario HTML, lo que evita que se envíen datos fuera del rango esperado al servidor._
+
 ### Los propósitos de cada prueba son: 
 1. Verificar que un usuario con credenciales correctas pueda iniciar sesión satisfactoriamente.
 2. Validar que el sistema no permita el acceso si la contraseña no coincide, aunque el correo exista.
