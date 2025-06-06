@@ -17,3 +17,4 @@
 - [HU Seleccionada como Prioritaria](https://github.com/Gaby20785/Grupo16-INF225/wiki/HU-Seleccionada-como-Prioritaria)
 - [Casos de prueba](https://github.com/Gaby20785/Grupo16-INF225/wiki/Casos-de-Prueba)
 - [Concerns](https://github.com/Gaby20785/Grupo16-INF225/wiki/Concerns)
+- [Iteración de historias de usuario](https://github.com/Gaby20785/Grupo16-INF225/wiki/Iteraci%C3%B3n-de-historias-de-usuario)
