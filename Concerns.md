@@ -2,17 +2,17 @@ _**Concern 1: Seguridad de la Información**_
 
 * **Impacto en atributos de calidad:** Seguridad.
 
-* **Explicación:** El cliente requiere que la información manejada por el sistema esté protegida contra accesos no autorizados y posibles vulnerabilidades. Este aspecto es fundamental en sistemas que manejan datos sensibles, como imágenes médicas o información de pacientes, donde la integridad y confidencialidad son prioridades.
+* **Explicación:** El cliente requiere que la información manejada por el sistema esté protegida contra accesos no autorizados y posibles vulnerabilidades. Es esencial asegurar que solo usuarios autorizados, como especialistas o administradores, puedan editar, publicar o eliminar los boletines.
 
 * **Impacto en decisiones de arquitectura:** Se hace necesario implementar mecanismos de autenticación y autorización robustos, así como conexiones seguras (HTTPS) para la transmisión de datos. También se debe proteger el sistema contra ataques comunes como inyecciones SQL y XSS mediante validación y sanitización de entradas. Estas decisiones influyen directamente en el diseño del backend, la configuración del servidor web y la elección de frameworks.
 
-* **Análisis del diseño actual:** El sistema utiliza XAMPP con Apache y MySQL, pero no se especifica el uso de medidas avanzadas de seguridad. La arquitectura no incluye protección activa contra amenazas comunes ni controles de acceso diferenciados.
+* **Análisis del diseño actual:** El sistema utiliza XAMPP con Apache y MySQL, pero no se especifica el uso de medidas avanzadas de seguridad. Se ha implementado control de sesión para cada tipo de usuario, pero aún no se aplican políticas estrictas de validación ni protección activa frente a ataques comunes. Tampoco se aplican cifrados para archivos o formularios sensibles.
 
 **Trade-offs y riesgos:**
 
 * **Trade-off:** La inclusión de capas adicionales de seguridad puede aumentar la complejidad del desarrollo y tener un impacto leve en el rendimiento.
 
-* **Riesgo:** Si no se abordan adecuadamente estos aspectos, el sistema puede ser vulnerable a ataques, comprometiendo información crítica del paciente y generando posibles consecuencias legales o reputacionales.
+* **Riesgo:** La falta de controles adecuados podría permitir que usuarios no autorizados accedan o alteren boletines, afectando la credibilidad del sistema o provocando filtraciones de información.
 
 ***
 
@@ -38,11 +38,11 @@ _**Concern 3: Usabilidad y Experiencia del Usuario**_
 
 * **Impacto en atributos de calidad:** Usabilidad y eficiencia.
 
-* **Explicación:** El sistema debe ser fácil de utilizar para los usuarios finales (por ejemplo, personal médico), quienes necesitan interfaces claras y flujos intuitivos para interactuar con los datos de manera eficiente. Una buena experiencia de usuario mejora la adopción del sistema y reduce errores operativos.
+* **Explicación:** El sistema será utilizado por especialistas/editores que no necesariamente tienen experiencia técnica, por lo que es esencial que las interfaces de edición, carga y consulta de boletines sean claras, intuitivas y funcionales. Una buena experiencia de usuario facilita la adopción del sistema y reduce errores.
 
 * **Impacto en decisiones de arquitectura:** El diseño debe priorizar interfaces intuitivas, accesibles y compatibles con múltiples dispositivos. Además, los flujos de navegación deben optimizarse para minimizar la carga cognitiva. Esto influye en la estructura del frontend, la elección de frameworks visuales, y la interacción con la lógica del sistema.
 
-* **Análisis del diseño actual:** El repositorio incluye prototipos y videos de presentación, lo cual muestra una intención de considerar la usabilidad. Sin embargo, no se menciona si se realizaron pruebas de usuario o si se han considerado principios de accesibilidad.
+* **Análisis del diseño actual:** El sistema utiliza TinyMCE para facilitar la edición de boletines y se han incorporado plantillas HTML para cada categoría. Sin embargo, aún no se han realizado pruebas de usabilidad con usuarios reales, ni se ha garantizado aún la accesibilidad.
 
 **Trade-offs y riesgos:**
 
