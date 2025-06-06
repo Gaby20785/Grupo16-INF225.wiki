@@ -1,8 +1,10 @@
-En el hito 3 se desarrollaron y testearon las funcionalidades de inicio de sesión y registro de usuarios, obteniendo en general los resultados esperados.
+Como parte de esta iteración, se realizó una evaluación del código desarrollado durante los hitos anteriores, centrado principalmente en las funcionalidades asociadas a la historia de usuario **HU010: Asignación de roles y permisos**, historia que se utilizó como base para las pruebas.
 
-Sin embargo, durante las pruebas del formulario de registro, se identificó un error crítico al intentar registrar un usuario con un correo ya existente en la base de datos. En lugar de manejarse adecuadamente, el sistema arrojaba un error fatal. A partir de lo anterior, se realizaron ajustes en el código para manejar correctamente este caso de error. El archivo modificado fue:
+En el hito 3 se testearon las funcionalidades de inicio de sesión y registro de usuarios, obteniendo en general los resultados esperados. Sin embargo, durante las pruebas del formulario de registro, se identificó un error crítico al intentar registrar un usuario con un correo ya existente en la base de datos. En lugar de manejarse adecuadamente, el sistema arrojaba un error fatal. 
 
-* crear_usuario.php: ahora detecta si un correo ya está registrado y muestra un mensaje de error.
+A partir de lo anterior, se realizaron ajustes en el código para manejar correctamente este caso de error. El archivo modificado fue:
+
+* crear_usuario.php
 
 Una vez realizadas las modificaciones, se repitieron las pruebas, obteniendo resultados exitosos para todos los casos:
 
