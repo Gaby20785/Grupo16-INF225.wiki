@@ -53,5 +53,11 @@ Se seleccionaron los dos primeros issues por su impacto en la calidad del códig
 
 **Acción tomada**: Si bien el impacto en la mantenibilidad es considerado medio, se optó por no aplicar esta recomendación debido a que el proyecto no utiliza Composer ni un sistema de autoloading. Para usar namespaces sería necesario reorganizar por completo la estructura del código, lo cual no es viable en esta etapa final del proyecto.
 
+### Otros Quality Issues Resueltos
 
+![image](https://github.com/user-attachments/assets/0eed2d33-df00-499d-ab32-826e36e6ee04)
 
+Además de los dos quality issues principales seleccionados, se resolvieron otros dos problemas menores identificados durante la inspección de código:
+
+* Se eliminó una etiqueta de cierre ?> innecesaria en un archivo PHP, siguiendo buenas prácticas para evitar errores de salida no deseada.
+* Se corrigió una declaración duplicada de la propiedad border-radius en la hoja de estilos styles-init.css, lo que mejora la claridad del código y previene posibles inconsistencias en el diseño.
