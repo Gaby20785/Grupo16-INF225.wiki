@@ -1,5 +1,3 @@
-# Inspección de Código con Sonarqube
-
 ## Sección seleccionada
 Se decidió analizar todos los archivos relacionados con la página de inicio, los cuales corresponen a:
 * init.html
