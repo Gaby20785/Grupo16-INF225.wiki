@@ -18,3 +18,4 @@
 - [Casos de prueba](https://github.com/Gaby20785/Grupo16-INF225/wiki/Casos-de-Prueba)
 - [Concerns](https://github.com/Gaby20785/Grupo16-INF225/wiki/Concerns)
 - [Iteración de historias de usuario](https://github.com/Gaby20785/Grupo16-INF225/wiki/Iteraci%C3%B3n-de-historias-de-usuario)
+- [Inspección de Código con Sonarqube](https://github.com/Gaby20785/Grupo16-INF225/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)
