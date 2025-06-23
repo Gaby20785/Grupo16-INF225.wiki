@@ -19,4 +19,5 @@
 - [Concerns](https://github.com/Gaby20785/Grupo16-INF225/wiki/Concerns)
 - [Iteración de historias de usuario](https://github.com/Gaby20785/Grupo16-INF225/wiki/Iteraci%C3%B3n-de-historias-de-usuario)
 - [Inspección de Código con Sonarqube](https://github.com/Gaby20785/Grupo16-INF225/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-Sonarqube)
+- [Plan de pruebas de performance con Jmeter](https://github.com/Gaby20785/Grupo16-INF225/wiki/Plan-de-pruebas-de-performance-con-Jmeter)
 - [Reestimación de historias de usuario](https://github.com/Gaby20785/Grupo16-INF225/wiki/Reestimación-de-historias-de-usuario)
