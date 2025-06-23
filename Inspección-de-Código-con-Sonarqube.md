@@ -34,7 +34,11 @@ Se seleccionaron el primer y el último issue debido a su severidad: alta en man
 
 **Acción tomada**: Se decidió aplicar la recomendación ya que la corrección era simple y rápida, y la severidad del impacto en la mantenibilidad era alta. Esto mejora la claridad del código y previene comportamientos inesperados o errores sutiles.
 
+![image](https://github.com/user-attachments/assets/941d8ba0-4b87-4663-b522-c8839562d89c)
+
+
 ### Issue 2: Propiedad CSS duplicada border-radius
+
 ![image](https://github.com/user-attachments/assets/882dd907-2651-4aee-9e27-d0bbe574dba2)
 
 **Descripción:** Se declaró border-radius dos veces para el mismo selector, lo que causa ambigüedad sobre qué valor prevalece.
@@ -46,10 +50,13 @@ Se seleccionaron el primer y el último issue debido a su severidad: alta en man
 **Archivo afectado:** styles-init.css
 
 **Recomendación de SonarCloud:** Eliminar la propiedad duplicada “border-radius”.
+
 ![image](https://github.com/user-attachments/assets/94b7ce7b-40a7-4d67-99ae-21ea162544c8)
 ![image](https://github.com/user-attachments/assets/6a433128-0012-47bc-8e65-ff6f3197203a)
 
 **Acción tomada**: Se decidió aplicar la recomendación ya que la corrección era simple y rápida, y la severidad del impacto en la confiabilidad era media. De esta forma se asegura la consistencia en el diseño, evitando comportamientos inesperados.
+![image](https://github.com/user-attachments/assets/4b8bb17b-40b1-4385-a30f-93831fc0480d)
+
 
 ### Otro Quality Issue Resuelto
 
@@ -58,6 +65,9 @@ Se seleccionaron el primer y el último issue debido a su severidad: alta en man
 Además de los dos quality issues principales seleccionados, se resolvió otro problema identificado durante la inspección de código, con un impacto bajo en la mantenibilidad, el cambio realizado fue:
 
 * Se eliminó una etiqueta de cierre ?> innecesaria en un archivo PHP, siguiendo buenas prácticas para evitar errores de salida no deseada.
+
+![image](https://github.com/user-attachments/assets/1a67b771-18f2-40de-b20f-7bafb166f5af)
+
 
 ## Nuevo Análisis de SonarCloud
 Al analizar los archivos seleccionados con SonarCloud, luego de haber realizado los cambios en el código, se obtuvieron los siguientes resultados:
