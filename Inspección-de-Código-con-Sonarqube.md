@@ -1,5 +1,5 @@
 ## Sección seleccionada
-Se decidió analizar todos los archivos relacionados con la página de inicio, los cuales corresponen a:
+Se decidió analizar todos los archivos relacionados con la página de inicio, los cuales corresponden a:
 * init.html
 * login.php
 * styles-init.css
@@ -32,7 +32,7 @@ Se seleccionaron el primer y el último issue debido a su severidad: alta en man
 
 ![image](https://github.com/user-attachments/assets/4e8e0139-e7d1-4175-a32d-a51d3305a683)
 
-**Acción tomada**: Se decidió aplicar la recomendación ya que la corrección era simple y rápida, y la severidad del impacto en la mantenibilidad era alta. Esto mejora la claridad del código y previene comportamientos inesperados o errores sutiles.
+**Acción tomada**: Se decidió aplicar la recomendación, ya que la corrección era simple y rápida, y la severidad del impacto en la mantenibilidad era alta. Esto mejora la claridad del código y previene comportamientos inesperados o errores sutiles.
 
 ![image](https://github.com/user-attachments/assets/941d8ba0-4b87-4663-b522-c8839562d89c)
 
